@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo 1 - Selectores de Clase, ID y Descendientes</title>
+  <link rel="stylesheet" href="ejemplo1_selectores.css">
+</head>
+<body>
+
+  <h1 id="titulo-principal">Selectores en CSS</h1>
+
+  <div class="seccion">
+    <h2>Selector de Clase</h2>
+    <p class="texto-destacado">Este párrafo usa la clase "texto-destacado".</p>
+    <p class="texto-destacado">Este también usa la misma clase.</p>
+    <p>Este párrafo no tiene clase especial.</p>
+  </div>
+
+  <div class="seccion" id="seccion-id">
+    <h2>Selector de ID</h2>
+    <p>Esta sección tiene el ID "seccion-id" que le da un fondo distinto.</p>
+    <p class="texto-destacado">Párrafo destacado dentro de la sección con ID.</p>
+  </div>
+
+  <div class="contenedor">
+    <h2>Selector Descendiente</h2>
+    <p>Este párrafo es descendiente del contenedor — recibe estilo especial.</p>
+    <div>
+      <p>Este también es descendiente (a través de otro div).</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 - Ejemplo 1 | CSS Guía 1</p>
+  </footer>
+
+</body>
+</html>
